@@ -1,0 +1,3 @@
+    Türkiye su kaynakları bakımından birçok su havzasına sahiptir. Bu kaynaklar birçok dünya ülkesinin önüne geçmemize sebep olmaktadır. Gerek Dicle gerekse Fırat nehirleri Türkiye topraklarından geçerek ülkemizi su kaynakları bakımından ön plana atmaktadır.
+
+Türkiye sınırları içerisinde ki tüm havzalardan numene alarak, gerekli su analizleri yaptırılmaktadır. Yapılan [su analizi](http://www.aemcevre.com/su/su-analizi-kaynaklari-koruma-altina-alir/)  sıralandırılarak suyun kalitesini ve kriterleri kontrol altına almaktadır. Bu nedenle Yapılan su analiz işlemlerine devam ederek su kalitesini en üst seviyede tutmayı hedeflemektedir.  
